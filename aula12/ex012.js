@@ -1,5 +1,6 @@
-var hora = 4
-console.log(`Agora são ${hora}:00 horas!`)
+var agora = new Date()
+var hora = agora.getHours()
+console.log(`Agora são ${hora} horas!`)
 if (hora >= 0 && hora <=5) {
     console.log('Boa madrugada!')
 } else if (hora >= 6 && hora <= 12) {
