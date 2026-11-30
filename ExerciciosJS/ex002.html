@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div#titulo {
+            font: 25pt Anallop;
+            background: rgb(208, 34, 89);
+            color: white;
+            width: 450px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+        }
+        div#button {
+            font: 25pt Anallop;
+            background: rgb(208, 34, 89);
+            color: white;
+            width: 450px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="titulo">
+        <strong>Digite um numero...</strong>
+    </div>
+    <div id="button">
+        <input type="text" id="numero">
+        <input type="button" value="verificar" onclick="verificar()">
+    </div>
+    <script>
+        function verificar() {
+            var num = Number(document.getElementById('numero').value)
+            if (num % 2 == 0) {
+                titulo.innerHTML = 'É par!'
+            } else {
+                titulo.innerHTML = 'É impar!'
+            }
+        }
+    </script>
+</body>
+</html>

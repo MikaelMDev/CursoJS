@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Média</title>
+    <style>
+        div#notas {
+            font: 25pt Anallop;
+            background: rgb(19, 144, 129);
+            color: white;
+            width: 450px;
+            height: 150px;
+            line-height: 150px;
+            text-align: center;
+        }
+        div#button {
+            font: 25pt Anallop;
+            background: rgb(19, 144, 129);
+            color: white;
+            width: 450px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="notas">
+        <strong>Digite duas notas...</strong>
+    </div>
+    <div id="button">
+        <input type="text" id="nota1">
+        <input type="text" id="nota2">
+        <input type="button" value="verificar" onclick="verificar()">        
+    </div>
+    <script>
+        function verificar() {
+            var n1 = Number(document.getElementById('nota1').value)
+            var n2 = Number(document.getElementById('nota2').value)
+            var m = (n1 + n2) / 2
+            if (m >= 6) {
+                notas.innerHTML = `Sua media foi ${m}, APROVADO!`
+                
+                
+            } else {
+                notas.innerHTML = `Sua media foi ${m}, REPROVADO!`
+            }
+        }
+    </script>
+</body>
+</html>

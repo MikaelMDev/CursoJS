@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div#ti {
+            font: 25pt Anallop;
+            background: rgb(68, 203, 47);
+            color: white;
+            width: 450px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+        }
+        div#button {
+           font: 25pt Anallop;
+            background: rgb(68, 203, 47);
+            color: white;
+            width: 450px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="ti">
+        Digite seu nome...
+    </div>
+    <div id="button">
+    <input type="text" name="nom" id="nome">
+    <input type="button" value="Click" onclick="aparecer()">
+    </div>
+    <script>
+        function aparecer() {
+            
+            var n = document.getElementById('nome').value
+            ti.innerHTML = `Que lindo seu nome, ${n}!`
+            ti.style.background = 'blue'
+        }
+    </script>
+</body>
+</html>

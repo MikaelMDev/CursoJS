@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idade</title>
+    <style>
+        div#ti {
+            font: 25pt Anallop;
+            background: rgb(125, 77, 184);
+            color: white;
+            width: 450px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+        }
+        div#button {
+            font: 40pt Anallop;
+            background: rgb(125, 77, 184);
+            color: white;
+            width: 450px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+
+        }
+    </style>
+</head>
+<body>
+    <div id="ti">
+        <strong>Digite sua idade...</strong>
+    </div>
+    <div id="button">
+        <input type="text" name="idade" id="idade">
+        <input type="button" value="verificar" onclick="verificar()">
+    </div>
+    <script>
+        function verificar() {
+            var digite = Number(document.getElementById('idade').value) //o .value esta puxando o valor digitado no input pra variavel
+            if (digite >= 18) {
+                ti.innerHTML = 'Maior de idade'
+            } else {
+                ti.innerHTML = 'Menor de idade'
+            }
+        }
+    </script>
+</body>
+</html>

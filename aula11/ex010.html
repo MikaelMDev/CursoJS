@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div#p {
+            font: 25pt Anallop;
+            background: rgb(68, 203, 47);
+            color: white;
+            width: 450px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+        }
+        div#interaçao {
+            font: 25pt Anallop;
+            background: rgb(68, 203, 47);
+            color: white;
+            width: 450px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="p">
+        Vivendo em...
+    </div>
+    <div id="interaçao">
+    <input type="text" name="pergunt" id="pergunta">
+    <input type="button" value="clicar" id="button" onclick="verificar()">
+    </div>
+    <script>
+        function verificar() {
+            var n = document.getElementById('pergunta').value
+            if (n == 'Brasil') {
+                p.innerHTML = `Você é Brasileiro!`
+            } else{
+                p.innerHTML = `Você é Estrangeiro!`
+            }
+        }
+    </script>
+</body>
+</html>

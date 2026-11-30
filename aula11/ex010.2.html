@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div#interaçao {
+            font: 25pt Anallop;
+            background: rgb(159, 92, 33);
+            color: white;
+            width: 450px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+        }
+        div#titulo {
+            font: 25pt Anallop;
+            background: rgb(159, 92, 33);
+            color: white;
+            width: 450px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="titulo">
+        <strong>Digite sua idade:</strong>
+    </div>
+    <div id="interaçao">
+        <input type="text" id="idade">
+        <input type="button" value="verificar" id="butao" onclick="verificar()">
+    </div>
+    <script>
+        function verificar() {
+            var idd = window.document.getElementById('idade').value
+            if (idd >= 18) {
+                titulo.innerHTML = 'Você ja tem idade suficiente!'
+            } else {
+                titulo.innerHTML = 'Espere mais um pouco!'
+            }
+        }
+    </script>
+</body>
+</html>
