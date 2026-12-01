@@ -4,57 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hora do Dia</title>
-    <style> 
-
-        div#format {
-        
-        background-color: #283867;
-        width: 500px;
-        height: 500px;
-        margin: auto;
-        padding: 10px;
-        box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.473);
-
-        }
-        h2#frase {
-            text-align: center;
-        }
-        h1#titulo {
-            text-align: center;
-        }
-        img#imagem {
-            width: 300px;
-            height: 300px;
-            border-radius: 50%;
-            text-align: center;
-            object-fit: cover;
-            display: block;
-            margin: 0 auto;
-        }
-    </style>
+    <link rel="stylesheet" href="ex001.css">
 </head>
-<body>
-    <h1 id="titulo">Hora do Dia</h1>
-    <div id="format">
-        <h2 id="frase">frase</h2>
-        <img src="https://i.pinimg.com/1200x/b3/7e/07/b37e07b53bcbb8d4ccce7fa7e13f0485.jpg" alt=imagem" id="imagem">
-    </div>
-    <script>
-        var agora = new Date()
-        hora = agora.getHours()
+<body >
+    <header>
+        <h1>Hora do Dia</h1>
+    </header>
 
-        function hora() {
-            if (hora >= 1 || hora <= 6) {
-                document.body.style.backgroundColor = '#283867';
-            } else if (hora >= 7 || hora <= 12) {
+    <section>
+        <div>Agora são 09:00 horas</div>
 
-                document.body.style.backgroundColor = '#283867';
-            } else if (hora >= 13 || hora <= 18) {
-                  document.body.style.backgroundColor = '#283867';
-            } else if (hora >= 19 || hora <= 23) {
-                  document.body.style.backgroundColor = '#283867';
-            }
-        }
-    </script>
+        <div>
+            <img src="https://cdn.discordapp.com/attachments/1441493614810107985/1577434687809527948/manha.jpg?ex=6b108c08&is=6b0f3a88&hm=565e172dc6ac2c938d72737f80524f7a4194cf20b5472c0be27cd5f6005e3b99&" alt="bomdia" id="bomdia">
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy;MikaelMDev</p>
+    </footer>
+
+   <script src="ex001.js"></script>
 </body>
 </html>
