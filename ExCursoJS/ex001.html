@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hora do Dia</title>
+    <style> 
+
+        div#format {
+        
+        background-color: #283867;
+        width: 500px;
+        height: 500px;
+        margin: auto;
+        padding: 10px;
+        box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.473);
+
+        }
+        h2#frase {
+            text-align: center;
+        }
+        h1#titulo {
+            text-align: center;
+        }
+        img#imagem {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            text-align: center;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="titulo">Hora do Dia</h1>
+    <div id="format">
+        <h2 id="frase">frase</h2>
+        <img src="https://i.pinimg.com/1200x/b3/7e/07/b37e07b53bcbb8d4ccce7fa7e13f0485.jpg" alt=imagem" id="imagem">
+    </div>
+    <script>
+        var agora = new Date()
+        hora = agora.getHours()
+
+        function hora() {
+            if (hora >= 1 || hora <= 6) {
+                document.body.style.backgroundColor = '#283867';
+            } else if (hora >= 7 || hora <= 12) {
+
+                document.body.style.backgroundColor = '#283867';
+            } else if (hora >= 13 || hora <= 18) {
+                  document.body.style.backgroundColor = '#283867';
+            } else if (hora >= 19 || hora <= 23) {
+                  document.body.style.backgroundColor = '#283867';
+            }
+        }
+    </script>
+</body>
+</html>
